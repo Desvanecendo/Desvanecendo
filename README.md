@@ -6,12 +6,10 @@ Um mero iniciante ainda :p
 ⚙️ Interesse em automação  
 💻 Atualmente usando C  
 
-Ainda decidindo entre Ciência da Computação e Engenharia de Controle e Automação.
-
 ## 🛠️ Tecnologias
 - Python
 - Lógica de programação
-- C
+- C/C++
 
 ## 📌 Projetos
 - Em breve
