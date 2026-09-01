@@ -8,7 +8,6 @@ Um mero iniciante ainda :p
 
 ## 🛠️ Tecnologias
 - Python
-- Lógica de programação
 - C/C++
 
 ## 📌 Projetos
