@@ -13,10 +13,6 @@ Um mero iniciante ainda :p
 ## 📌 Projetos
 - Em breve
 
-
-## 🎧
-Sem música, nada aqui funciona.
-
 <!--
 **Desvanecendo/Desvanecendo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
