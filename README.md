@@ -11,7 +11,7 @@ Um mero iniciante ainda :p
 - C/C++
 
 ## 📌 Projetos
-- Em breve
+ - [Despertador com MQTT](https://github.com/guilherme740270-create/despertador-iot-mqtt)
 
 <!--
 **Desvanecendo/Desvanecendo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
