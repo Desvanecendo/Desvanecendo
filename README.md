@@ -6,7 +6,7 @@ Um mero iniciante ainda :p
 ⚙️ Interesse em automação  
 💻 Atualmente usando C  
 
-## 🛠️ Tecnologias
+## 🛠️ Linguagens
 - Python
 - C/C++
 
